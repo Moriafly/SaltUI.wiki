@@ -8,12 +8,14 @@ DEMO 可以查看项目 app 文件夹
 
 ### SaltDimens
 
+为 SaltUI 中元素编排边距的设定，可以查看 SaltUI 设计理念
+
 - `corner` 全局基本组件圆角大小
-- outerHorizontalPadding
-- innerHorizontalPadding
-- outerVerticalPadding
-- innerVerticalPadding
-- contentPadding
+- `outerHorizontalPadding` 外部横向边距
+- `innerHorizontalPadding` 内部横向边距
+- `outerVerticalPadding` 外部竖向边距
+- `innerVerticalPadding` 内部竖向边距
+- `contentPadding` 外/部元素边距（不涉及内外层相连）
 
 ### UnstableSaltApi 注解
 
