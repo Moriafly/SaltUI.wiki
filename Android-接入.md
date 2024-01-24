@@ -6,6 +6,15 @@ DEMO 可以查看项目 app 文件夹
 
 ### SaltTheme
 
+### SaltDimens
+
+`corner` 全局基本组件圆角大小
+outerHorizontalPadding
+innerHorizontalPadding
+outerVerticalPadding
+innerVerticalPadding
+contentPadding
+
 ### UnstableSaltApi 注解
 
 表示此组件或者方法非稳定
