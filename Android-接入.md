@@ -8,7 +8,7 @@ DEMO 可以查看项目 app 文件夹
 
 ### SaltDimens
 
-为 SaltUI 中元素编排边距的设定，可以查看 SaltUI 设计理念
+为 SaltUI 中元素编排边距的设定，可以查看 SaltUI [设计理念](https://github.com/Moriafly/SaltUI/wiki/%E8%AE%BE%E8%AE%A1%E7%90%86%E5%BF%B5)
 
 - `corner` 全局基本组件圆角大小
 - `outerHorizontalPadding` 外部横向边距
